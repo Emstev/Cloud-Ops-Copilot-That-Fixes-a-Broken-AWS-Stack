@@ -9,7 +9,7 @@
 ![Human in control](https://img.shields.io/badge/Writes%20and%20deploys-human%20approved-success)
 ![Built with](https://img.shields.io/badge/Built%20with-Cloudboosta-purple)
 
-![Architecture](architecture.svg)
+![Architecture](architecture)
 
 ---
 
